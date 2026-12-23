@@ -4,7 +4,7 @@
 <meta property="og:title" content="산타야 잡아봐라"><meta property="og:description" content="단베레스트 정상에서 산타의 선물을 훔치고 냅다 튀어라!"><meta property="og:image" content="https://santayaa.github.io/poster.jpg"><meta property="og:url" content="https://santayaa.github.io/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@300;500;600&display=swap">
 <link rel="preload" as="image" href="poster.jpg">
-<link rel="stylesheet" href="style.90cb1350.css"></head>
+<link rel="stylesheet" href="style.89a8398a.css"></head>
 <body><main id="app" data-s="title">
 <canvas id="gl" aria-label="게임 화면"></canvas>
 <section id="title"><video id="vid" src="intro.mp4" poster="poster.jpg" autoplay muted loop playsinline webkit-playsinline preload="auto"></video>
@@ -17,10 +17,10 @@
 <div id="got" aria-live="polite"><b></b><span></span></div>
 <section id="ask" role="dialog" aria-modal="true" aria-labelledby="askq"><div class="card"><h2 id="askq">다른 선물 상자를 훔치겠습니까?</h2><div class="acts"><button id="yes" class="btn">예</button><button id="no" class="btn alt">아니요</button></div></div></section>
 <section id="panel"><div class="card"><p class="tag"></p><h2></h2><p class="desc"></p><div class="acts"></div></div></section>
-<button id="snd" aria-label="소리 켜기" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16.5 9.5l5 5M21.5 9.5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+<button id="snd" aria-label="소리 끄기" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16.5 9.5l5 5M21.5 9.5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 </main><script>
 // 게임이 못 뜰 때 멈춰 있지 않고 안내한다: 3D가 안 되는 오래된 브라우저 / 파일을 못 받은 경우
 (function(){var b=document.getElementById('start');function no(t,again){if(window.__ok)return;b.textContent=t;if(again){b.disabled=false;b.onclick=function(){location.reload()}}else{b.disabled=true;b.style.fontSize='17px';b.style.padding='20px 24px'}}
 var c=document.createElement('canvas'),g=window.WebGL2RenderingContext&&c.getContext('webgl2'),OLD='크롬이나 사파리로 열어 주세요';if(!g)no(OLD);else{var x=g.getExtension('WEBGL_lose_context');if(x)x.loseContext()}
 addEventListener('error',function(e){var t=e.target;if(t&&t.tagName=='SCRIPT'){if(t.type=='module')no('다시 불러오기',1)}else if(/(game|main|world|pick|net)[.\w]*\.js/.test(e.filename||''))no(OLD)},true);addEventListener('unhandledrejection',function(){no('다시 불러오기',1)})})();
-</script><script type="module" src="game.0c611e41.js"></script></body></html>
+</script><script type="module" src="game.8272045e.js"></script></body></html>
